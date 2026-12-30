@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Appearance Studio",
+    "description": "Tune dark mode from Settings > Appearance Studio: adjust text color and brightness, background color and brightness, plus font size and family for text, code, and terminal. Palette changes affect dark mode only; turn off the switch to restore DSH's native dark theme. Font settings stay in sync with DSH's built-in settings."
+  }
+}

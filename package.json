@@ -1,0 +1,57 @@
+{
+  "name": "appearance-studio",
+  "version": "1.0.0",
+  "author": "lrgtaiji",
+  "description": "Tune DSH dark-mode text and background colors, brightness, and typography from a dedicated settings page.",
+  "homepage": "https://github.com/lrgtaiji/dsh-appearance-studio#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lrgtaiji/dsh-appearance-studio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lrgtaiji/dsh-appearance-studio/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "appearance"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "vendor",
+    "tests"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general"
+      ]
+    }
+  }
+}
